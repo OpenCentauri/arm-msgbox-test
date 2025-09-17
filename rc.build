@@ -1,0 +1,4 @@
+arm-linux-gnueabihf-gcc msgbox.c -o msgbox
+arm-linux-gnueabihf-gcc msgboxin.c -o msgboxin
+arm-linux-gnueabihf-gcc msgboxkill.c -o msgboxkill
+#scp msgbox msgboxin carbon2:
